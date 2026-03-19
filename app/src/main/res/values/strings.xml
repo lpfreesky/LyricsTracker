@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LyricsTracker</string>
+    <string name="notification_listener_label">LyricsTracker Playback Access</string>
+</resources>
